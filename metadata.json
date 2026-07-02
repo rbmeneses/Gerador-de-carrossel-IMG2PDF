@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Carrossel para LinkedIn",
+  "description": "Transforme suas imagens e capturas de tela em um PDF deslizável perfeito para carrosséis do LinkedIn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
